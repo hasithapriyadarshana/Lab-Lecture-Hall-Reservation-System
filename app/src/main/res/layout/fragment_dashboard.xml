@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="?attr android:colorBackground"
+    android:background="@color/surface_background"
     tools:context=".ui.DashboardFragment">
 
     <com.google.android.material.appbar.MaterialToolbar
@@ -12,7 +12,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr actionBarSize"
         android:minHeight="?attr actionBarSize"
-        android:background="?attr colorPrimary"
+        android:background="@color/brand_primary"
         app:title="@string/app_name"
         app:navigationIcon="@drawable/ic_back" />
 
@@ -48,7 +48,7 @@
                         android:id="@+id/tvDashboardGreeting"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textColor="?attr colorOnSurface"
+                        android:textColor="@color/white"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -82,10 +82,10 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:background="?attr colorSurface"
+                android:background="@color/surface_card"
                 android:padding="16dp"
                 android:cornerRadius="@dimen/card_corner_radius"
-                android:shadowColor="?attr colorShadow"
+                android:shadowColor="#00000020"
                 android:shadowDx="0"
                 android:shadowDy="2"
                 android:shadowRadius="4">
@@ -100,7 +100,7 @@
                         android:id="@+id/tvStatTotal"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textColor="?attr colorOnSurface"
+                        android:textColor="@color/white"
                         android:textSize="20sp"
                         android:textStyle="bold" />
 
@@ -108,7 +108,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Schedules"
-                        android:textColor="?attr colorOnSurfaceVariant"
+                        android:textColor="#CCFBF1"
                         android:textSize="12sp" />
                 </LinearLayout>
             </LinearLayout>
@@ -118,10 +118,10 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:background="?attr colorSurface"
+                android:background="@color/surface_card"
                 android:padding="16dp"
                 android:cornerRadius="@dimen/card_corner_radius"
-                android:shadowColor="?attr colorShadow"
+                android:shadowColor="#00000020"
                 android:shadowDx="0"
                 android:shadowDy="2"
                 android:shadowRadius="4">
@@ -136,7 +136,7 @@
                         android:id="@+id/tvStatOpen"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textColor="?attr colorOnSurface"
+                        android:textColor="@color/white"
                         android:textSize="20sp"
                         android:textStyle="bold" />
 
@@ -144,7 +144,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Open Slots"
-                        android:textColor="?attr colorOnSurfaceVariant"
+                        android:textColor="#CCFBF1"
                         android:textSize="12sp" />
                 </LinearLayout>
             </LinearLayout>
@@ -154,10 +154,10 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:background="?attr colorSurface"
+                android:background="@color/surface_card"
                 android:padding="16dp"
                 android:cornerRadius="@dimen/card_corner_radius"
-                android:shadowColor="?attr colorShadow"
+                android:shadowColor="#00000020"
                 android:shadowDx="0"
                 android:shadowDy="2"
                 android:shadowRadius="4">
@@ -172,7 +172,7 @@
                         android:id="@+id/tvStatMine"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textColor="?attr colorOnSurface"
+                        android:textColor="@color/white"
                         android:textSize="20sp"
                         android:textStyle="bold" />
 
@@ -180,14 +180,14 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="My Bookings"
-                        android:textColor="?attr colorOnSurfaceVariant"
+                        android:textColor="#CCFBF1"
                         android:textSize="12sp" />
                 </LinearLayout>
             </LinearLayout>
         </LinearLayout>
 
         <com.google.android.material.textfield.TextInputLayout
-            style="?widget.material3.textfield.outlinedbox"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
@@ -218,7 +218,7 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipAll"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:checked="true"
@@ -226,28 +226,28 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipLabs"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/filter_labs" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipHalls"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/filter_halls" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipMine"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/filter_my_bookings" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipOpen"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/filter_open_slots" />
@@ -257,7 +257,7 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="2dp">
+            android:layoutMarginTop="2dp">
 
             <com.google.android.material.chip.ChipGroup
                 android:id="@+id/chipGroupDate"
@@ -268,7 +268,7 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipDateAll"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:checked="true"
@@ -276,21 +276,21 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipDateToday"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/date_today" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipDateTomorrow"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/date_tomorrow" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipDatePick"
-                    style="?widget.material3.chip.filter"
+                    style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/date_pick" />
@@ -320,15 +320,15 @@
             <ImageView
                 android:layout_width="80dp"
                 android:layout_height="80dp"
-                android:layout_marginBottom="12dp"
+                android:layoutMarginBottom="12dp"
                 android:src="@drawable/ic_empty_state"
-                android:tint="?attr colorOnSurfaceVariant" />
+                android:tint="#64748B" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/empty_schedule_title"
-                android:textColor="?attr colorOnSurface"
+                android:textColor="#0F172A"
                 android:textSize="17sp"
                 android:textStyle="bold" />
 
@@ -338,7 +338,7 @@
                 android:layout_marginTop="6dp"
                 android:gravity="center"
                 android:text="@string/empty_schedule_subtitle"
-                android:textColor="?attr colorOnSurfaceVariant"
+                android:textColor="#64748B"
                 android:textSize="14sp" />
         </LinearLayout>
     </LinearLayout>
