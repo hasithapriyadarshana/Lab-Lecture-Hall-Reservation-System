@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layoutMargin="8dp"
+    android:layout_margin="8dp"
     app:cardBackgroundColor="@color/surface_card"
     app:cardCornerRadius="@dimen/card_corner_radius"
     app:cardElevation="2dp"
@@ -18,35 +18,35 @@
         android:padding="16dp">
 
         <LinearLayout
-            android:layoutWidth="match_parent"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
             <ImageView
                 android:id="@+id/ivVenueIcon"
-                android:layoutWidth="24dp"
-                android:layoutHeight="24dp"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
                 android:contentDescription="Venue Type"
                 app:tint="#64748B"
                 tools:src="@drawable/ic_lab" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/tvVenueBadge"
-                style="?widget.material3.chip.filter"
-                android:layoutWidth="wrap_content"
-                android:layoutHeight="wrap_content"
-                android:layoutMarginStart="6dp"
+                style="?attr/chipStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
                 android:textColor="@color/brand_primary"
                 android:textSize="12sp"
                 android:textStyle="bold" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/tvStatusBadge"
-                style="?widget.material3.chip.filter"
-                android:layoutWidth="wrap_content"
-                android:layoutHeight="wrap_content"
-                android:layoutMarginStart="8dp"
+                style="?attr/chipStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
                 android:paddingHorizontal="8dp"
                 android:paddingVertical="3dp"
                 android:textSize="10sp"
@@ -55,49 +55,49 @@
 
         <TextView
             android:id="@+id/tvCourseTitle"
-            android:layoutWidth="match_parent"
-            android:layoutHeight="wrap_content"
-            android:layoutMarginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
             android:textColor="#0F172A"
             android:textSize="15sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tvVenueDetail"
-            android:layoutWidth="match_parent"
-            android:layoutHeight="wrap_content"
-            android:layoutMarginTop="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
             android:textColor="#64748B"
             android:textSize="12sp" />
 
         <TextView
             android:id="@+id/tvDateTime"
-            android:layoutWidth="match_parent"
-            android:layoutHeight="wrap_content"
-            android:layoutMarginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
             android:textColor="#0F172A"
             android:textSize="13sp" />
 
         <LinearLayout
-            android:layoutWidth="match_parent"
-            android:layoutHeight="wrap_content"
-            android:layoutMarginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
             <TextView
                 android:id="@+id/tvLecturer"
-                android:layoutWidth="0dp"
-                android:layoutHeight="wrap_content"
-                android:layoutWeight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:textColor="#64748B"
                 android:textSize="11sp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnCheckReservation"
-                style="?widget.material3.button tonal"
-                android:layoutWidth="wrap_content"
-                android:layoutHeight="36dp"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
                 android:text="@string/btn_check_details"
                 android:textAllCaps="false"
                 android:textSize="12sp"

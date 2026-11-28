@@ -10,7 +10,7 @@
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layoutMarginHorizontal="@dimen/screen_horizontal_padding"
+        android:layout_marginHorizontal="@dimen/screen_horizontal_padding"
         android:background="@color/surface_card"
         app:cardBackgroundColor="@color/surface_card"
         app:cardCornerRadius="@dimen/card_corner_radius"
@@ -33,15 +33,15 @@
                 <ImageView
                     android:layout_width="64dp"
                     android:layout_height="64dp"
-                    android:layoutMarginBottom="16dp"
+                    android:layout_marginBottom="16dp"
                     android:contentDescription="@string/app_name"
                     android:src="@drawable/ic_campus_logo"
-                    android:tint="@color/brand_primary" />
+                    app:tint="@color/brand_primary" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layoutMarginBottom="8dp"
+                    android:layout_marginBottom="8dp"
                     android:letterSpacing="0.08"
                     android:text="@string/welcome_badge"
                     android:textColor="#64748B"
@@ -52,7 +52,7 @@
                     android:id="@+id/tvWelcomeAppName"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layoutMarginBottom="4dp"
+                    android:layout_marginBottom="4dp"
                     android:text="@string/app_name"
                     android:textColor="#0F172A"
                     android:textSize="28sp"
@@ -61,7 +61,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layoutMarginBottom="4dp"
+                    android:layout_marginBottom="4dp"
                     android:text="@string/app_full_title"
                     android:textColor="#64748B"
                     android:textSize="15sp"
@@ -79,8 +79,8 @@
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layoutMarginTop="24dp"
-                android:foreground="?attr selectableItemBackgroundBorderless"
+                android:layout_marginTop="24dp"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
                 app:cardBackgroundColor="@color/surface_card"
                 app:cardCornerRadius="@dimen/card_corner_radius"
                 app:cardElevation="2dp"
@@ -104,19 +104,19 @@
                     <View
                         android:layout_width="match_parent"
                         android:layout_height="1dp"
-                        android:layoutMarginVertical="20dp"
+                        android:layout_marginVertical="20dp"
                         android:background="#E2E8F0" />
 
                     <LinearLayout
                         android:layout_width="match_parent"
-                        android:layoutHeight="wrap_content"
+                        android:layout_height="wrap_content"
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
                         android:paddingEnd="12dp">
 
                         <ImageView
                             android:layout_width="32dp"
-                            android:layoutHeight="32dp"
+                            android:layout_height="32dp"
                             android:contentDescription="@string/welcome_feature_1_title"
                             android:src="@drawable/ic_lab"
                             app:tint="@color/brand_primary" />
@@ -124,7 +124,7 @@
                         <LinearLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
-                            android:layoutMarginStart="14dp"
+                            android:layout_marginStart="14dp"
                             android:layout_weight="1"
                             android:orientation="vertical">
 
@@ -138,8 +138,8 @@
 
                             <TextView
                                 android:layout_width="wrap_content"
-                                android:layoutHeight="wrap_content"
-                                android:layoutMarginTop="2dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
                                 android:text="@string/welcome_feature_1_desc"
                                 android:textColor="#64748B"
                                 android:textSize="13sp" />
@@ -148,38 +148,38 @@
 
                     <LinearLayout
                         android:layout_width="match_parent"
-                        android:layoutHeight="wrap_content"
+                        android:layout_height="wrap_content"
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
                         android:paddingEnd="12dp"
-                        android:layoutMarginTop="12dp">
+                        android:layout_marginTop="12dp">
 
                         <ImageView
-                            android:layoutWidth="32dp"
-                            android:layoutHeight="32dp"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
                             android:contentDescription="@string/welcome_feature_2_title"
                             android:src="@drawable/ic_lecture_hall"
                             app:tint="@color/brand_secondary" />
 
                         <LinearLayout
-                            android:layoutWidth="0dp"
-                            android:layoutHeight="wrap_content"
-                            android:layoutMarginStart="14dp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="14dp"
                             android:layout_weight="1"
                             android:orientation="vertical">
 
                             <TextView
-                                android:layoutWidth="wrap_content"
-                                android:layoutHeight="wrap_content"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
                                 android:text="@string/welcome_feature_2_title"
                                 android:textColor="#0F172A"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
 
                             <TextView
-                                android:layoutWidth="wrap_content"
-                                android:layoutHeight="wrap_content"
-                                android:layoutMarginTop="2dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
                                 android:text="@string/welcome_feature_2_desc"
                                 android:textColor="#64748B"
                                 android:textSize="13sp" />
@@ -187,39 +187,39 @@
                     </LinearLayout>
 
                     <LinearLayout
-                        android:layoutWidth="match_parent"
-                        android:layoutHeight="wrap_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
                         android:paddingEnd="12dp"
-                        android:layoutMarginTop="12dp">
+                        android:layout_marginTop="12dp">
 
                         <ImageView
-                            android:layoutWidth="32dp"
-                            android:layoutHeight="32dp"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
                             android:contentDescription="@string/welcome_feature_3_title"
                             android:src="@drawable/ic_notifications"
                             app:tint="@color/brand_primary" />
 
                         <LinearLayout
-                            android:layoutWidth="0dp"
-                            android:layoutHeight="wrap_content"
-                            android:layoutMarginStart="14dp"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="14dp"
                             android:layout_weight="1"
                             android:orientation="vertical">
 
                             <TextView
-                                android:layoutWidth="wrap_content"
-                                android:layoutHeight="wrap_content"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
                                 android:text="@string/welcome_feature_3_title"
                                 android:textColor="#0F172A"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
 
                             <TextView
-                                android:layoutWidth="wrap_content"
-                                android:layoutHeight="wrap_content"
-                                android:layoutMarginTop="2dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
                                 android:text="@string/welcome_feature_3_desc"
                                 android:textColor="#64748B"
                                 android:textSize="13sp" />
@@ -230,22 +230,21 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnWelcomeLogin"
-                android:layoutWidth="match_parent"
-                android:layoutHeight="56dp"
-                android:layoutMarginTop="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
                 android:text="@string/welcome_btn_login"
                 android:textAllCaps="false"
                 android:textSize="16sp"
                 app:cornerRadius="16dp"
-                app:backgroundColor="@color/brand_primary"
                 app:backgroundTint="@color/brand_primary" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnWelcomeRegister"
                 style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layoutWidth="match_parent"
-                android:layoutHeight="56dp"
-                android:layoutMarginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
                 android:text="@string/welcome_btn_register"
                 android:textSize="16sp"
                 app:cornerRadius="16dp"

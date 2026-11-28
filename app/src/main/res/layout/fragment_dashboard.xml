@@ -4,17 +4,15 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/surface_background"
     tools:context=".ui.DashboardFragment">
 
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
-        android:layout_height="?attr actionBarSize"
-        android:minHeight="?attr actionBarSize"
+        android:layout_height="?attr/actionBarSize"
+        android:minHeight="?attr/actionBarSize"
         android:background="@color/brand_primary"
-        app:title="@string/app_name"
-        app:navigationIcon="@drawable/ic_back" />
+        app:title="@string/app_name" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -84,7 +82,6 @@
                 android:orientation="vertical"
                 android:background="@color/surface_card"
                 android:padding="16dp"
-                android:cornerRadius="@dimen/card_corner_radius"
                 android:shadowColor="#00000020"
                 android:shadowDx="0"
                 android:shadowDy="2"
@@ -120,7 +117,6 @@
                 android:orientation="vertical"
                 android:background="@color/surface_card"
                 android:padding="16dp"
-                android:cornerRadius="@dimen/card_corner_radius"
                 android:shadowColor="#00000020"
                 android:shadowDx="0"
                 android:shadowDy="2"
@@ -156,7 +152,6 @@
                 android:orientation="vertical"
                 android:background="@color/surface_card"
                 android:padding="16dp"
-                android:cornerRadius="@dimen/card_corner_radius"
                 android:shadowColor="#00000020"
                 android:shadowDx="0"
                 android:shadowDy="2"
@@ -207,14 +202,14 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layoutMarginTop="8dp">
+            android:layout_marginTop="8dp">
 
             <com.google.android.material.chip.ChipGroup
                 android:id="@+id/chipGroupCategory"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:singleLine="true"
-                android:selectionRequired="true">
+                app:selectionRequired="true">
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipAll"
@@ -257,14 +252,14 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layoutMarginTop="2dp">
+            android:layout_marginTop="2dp">
 
             <com.google.android.material.chip.ChipGroup
                 android:id="@+id/chipGroupDate"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:singleLine="true"
-                android:selectionRequired="true">
+                app:selectionRequired="true">
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipDateAll"
@@ -318,9 +313,9 @@
             android:visibility="gone">
 
             <ImageView
-                android:layoutWidth="80dp"
-                android:layoutHeight="80dp"
-                android:layoutMarginBottom="12dp"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginBottom="12dp"
                 android:background="#E2E8F0"
                 android:contentDescription="@string/empty_schedule_title" />
 
@@ -348,7 +343,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
-        android:layoutMargin="16dp"
+        android:layout_margin="16dp"
         android:text="@string/fab_new_booking"
         app:icon="@drawable/ic_add" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
