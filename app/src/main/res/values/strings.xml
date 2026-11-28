@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">CampusSpace</string>
+    <string name="app_full_title">Lab &amp; Lecture Hall Reservation System</string>
+    <string name="app_tagline">Book campus laboratories, check live lecture hall schedules, and never miss a session.</string>
+
+    <!-- Toolbar & Menu -->
+    <string name="menu_dark_mode">Toggle Dark Mode</string>
+    <string name="menu_logout">Sign Out</string>
+
+    <!-- Screen Titles -->
+    <string name="title_welcome">CampusSpace</string>
+    <string name="title_login">Sign In</string>
+    <string name="title_register">Create Account</string>
+    <string name="title_forgot_password">Reset Password</string>
+    <string name="title_dashboard">Schedule Dashboard</string>
+    <string name="title_reservation_detail">Reservation Details</string>
+    <string name="title_create_reservation">New Reservation</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_badge">SMART CAMPUS SCHEDULING</string>
+    <string name="welcome_btn_login">Log In</string>
+    <string name="welcome_btn_register">Register</string>
+    <string name="welcome_feature_1_title">Live Lab &amp; Hall Availability</string>
+    <string name="welcome_feature_1_desc">Browse confirmed classes, pending bookings, and open slots across campus buildings.</string>
+    <string name="welcome_feature_2_title">Conflict-Free SQLite Booking</string>
+    <string name="welcome_feature_2_desc">Automatic time-overlap validation prevents double-booking any room.</string>
+    <string name="welcome_feature_3_title">Calendar &amp; Reminder Alerts</string>
+    <string name="welcome_feature_3_desc">Save sessions to your device calendar or trigger instant local reminders.</string>
+
+    <!-- Login Screen -->
+    <string name="login_subtitle">Enter your university User ID and password to manage reservations.</string>
+    <string name="hint_user_id">User ID (e.g., STU202401)</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_forgot_password">Forgot Password?</string>
+    <string name="login_no_account">New to CampusSpace? Register here</string>
+    <string name="demo_accounts_title">Quick Demo Accounts</string>
+    <string name="demo_student">Student (STU202401)</string>
+    <string name="demo_lecturer">Lecturer (LEC1001)</string>
+    <string name="demo_coordinator">Coordinator (ADM001)</string>
+
+    <!-- Register Screen -->
+    <string name="register_subtitle">Register your student or lecturer profile for lab and hall access.</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">University Email</string>
+    <string name="hint_department">Department / Program</string>
+    <string name="hint_role">Account Role</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_create_account">Create Account</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_subtitle">Verify your User ID and registered email to set a new password.</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="btn_reset_password">Reset Password</string>
+
+    <!-- Dashboard -->
+    <string name="search_schedule_hint">Search course, hall, lab, or lecturer</string>
+    <string name="filter_all">All</string>
+    <string name="filter_labs">Labs</string>
+    <string name="filter_halls">Lecture Halls</string>
+    <string name="filter_my_bookings">My Bookings</string>
+    <string name="filter_open_slots">Open Slots</string>
+    <string name="date_all">All Dates</string>
+    <string name="date_today">Today</string>
+    <string name="date_tomorrow">Tomorrow</string>
+    <string name="date_pick">Pick Date</string>
+    <string name="btn_check_details">Check</string>
+    <string name="fab_new_booking">Book Venue</string>
+    <string name="empty_schedule_title">No matching schedules</string>
+    <string name="empty_schedule_subtitle">Try clearing your search or switching date/venue filters, or create a new booking.</string>
+
+    <!-- Reservation Detail -->
+    <string name="btn_reserve_slot">Reserve This Slot</string>
+    <string name="btn_cancel_reservation">Cancel Reservation</string>
+    <string name="btn_approve_reservation">Approve Booking</string>
+    <string name="btn_set_reminder">Send Reminder</string>
+    <string name="btn_add_calendar">Add to Calendar</string>
+
+    <!-- Create Reservation -->
+    <string name="hint_venue">Select Lab or Lecture Hall</string>
+    <string name="hint_course_code">Course Code (e.g., IIC3452)</string>
+    <string name="hint_course_title">Course or Session Title</string>
+    <string name="hint_lecturer_name">Lecturer / Organizer Name</string>
+    <string name="hint_date">Date (YYYY-MM-DD)</string>
+    <string name="hint_start_time">Start Time</string>
+    <string name="hint_end_time">End Time</string>
+    <string name="hint_notes">Session Notes (optional)</string>
+    <string name="btn_confirm_reservation">Confirm Reservation</string>
+</resources>
