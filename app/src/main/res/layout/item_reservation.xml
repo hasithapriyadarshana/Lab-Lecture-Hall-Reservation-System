@@ -4,11 +4,11 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="6dp"
-    app:cardBackgroundColor="@color/surface_card"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="?attr colorSurface"
     app:cardCornerRadius="@dimen/card_corner_radius"
-    app:cardElevation="0dp"
-    app:strokeColor="@color/stroke_subtle"
+    app:cardElevation="2dp"
+    app:strokeColor="?attr colorStrokeSubtle"
     app:strokeWidth="1dp">
 
     <LinearLayout
@@ -25,95 +25,84 @@
 
             <ImageView
                 android:id="@+id/ivVenueIcon"
-                android:layout_width="22dp"
-                android:layout_height="22dp"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
                 android:contentDescription="Venue Type"
-                app:tint="@color/brand_primary"
+                app:tint="?attr colorOnSurface"
                 tools:src="@drawable/ic_lab" />
 
-            <TextView
+            <com.google.android.material.chip.Chip
                 android:id="@+id/tvVenueBadge"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_weight="1"
-                android:textColor="@color/brand_primary"
-                android:textSize="13sp"
-                android:textStyle="bold"
-                tools:text="LAB-A1 • Computer Lab" />
-
-            <TextView
-                android:id="@+id/tvStatusBadge"
+                style="?widget.material3.chip.filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:paddingHorizontal="10dp"
-                android:paddingVertical="4dp"
-                android:textSize="11sp"
-                android:textStyle="bold"
-                tools:background="@color/status_confirmed_bg"
-                tools:text="Confirmed"
-                tools:textColor="@color/status_confirmed_text" />
+                android:layout_marginStart="6dp"
+                android:textColor="?attr colorBrandPrimary"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/tvStatusBadge"
+                style="?widget.material3.chip.filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:textSize="10sp"
+                android:textStyle="bold" />
         </LinearLayout>
 
         <TextView
             android:id="@+id/tvCourseTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:textColor="@color/text_primary"
-            android:textSize="16sp"
-            android:textStyle="bold"
-            tools:text="IIC3452 — Mobile Application Development" />
+            android:layout_marginTop="12dp"
+            android:textColor="?attr colorOnSurface"
+            android:textSize="15sp"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tvVenueDetail"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:textColor="@color/text_secondary"
-            android:textSize="13sp"
-            tools:text="Software Engineering Lab 01 • Technology Block A (45 seats)" />
+            android:layout_marginTop="6dp"
+            android:textColor="?attr colorOnSurfaceSecondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvDateTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="?attr colorOnSurface"
+            android:textSize="13sp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="10dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
-            <LinearLayout
+            <TextView
+                android:id="@+id/tvLecturer"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/tvDateTime"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary"
-                    android:textSize="13sp"
-                    android:textStyle="bold"
-                    tools:text="2026-11-28 • 08:30 – 10:30" />
-
-                <TextView
-                    android:id="@+id/tvLecturer"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:textColor="@color/text_muted"
-                    android:textSize="12sp"
-                    tools:text="Dr. Kasun Silva" />
-            </LinearLayout>
+                android:textColor="?attr colorOnSurfaceSecondary"
+                android:textSize="11sp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnCheckReservation"
-                style="@style/Widget.Material3.Button.TonalButton"
+                style="?widget.material3.button tonal"
                 android:layout_width="wrap_content"
-                android:layout_height="40dp"
+                android:layout_height="36dp"
                 android:text="@string/btn_check_details"
-                android:textSize="13sp"
-                app:cornerRadius="10dp" />
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                android:textColor="?attr colorBrandPrimary"
+                app:cornerRadius="8dp" />
         </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>
