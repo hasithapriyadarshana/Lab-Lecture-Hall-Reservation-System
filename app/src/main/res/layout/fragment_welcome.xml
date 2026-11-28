@@ -31,12 +31,11 @@
                 android:orientation="vertical">
 
                 <ImageView
-                    android:layout_width="64dp"
-                    android:layout_height="64dp"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
                     android:layout_marginBottom="16dp"
                     android:contentDescription="@string/app_name"
-                    android:src="@drawable/ic_campus_logo"
-                    app:tint="@color/brand_primary" />
+                    android:src="@drawable/usjp_logo" />
 
                 <TextView
                     android:layout_width="wrap_content"
