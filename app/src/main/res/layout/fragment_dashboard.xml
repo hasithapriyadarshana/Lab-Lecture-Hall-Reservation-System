@@ -207,7 +207,7 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp">
+            android:layoutMarginTop="8dp">
 
             <com.google.android.material.chip.ChipGroup
                 android:id="@+id/chipGroupCategory"
@@ -318,11 +318,11 @@
             android:visibility="gone">
 
             <ImageView
-                android:layout_width="80dp"
-                android:layout_height="80dp"
+                android:layoutWidth="80dp"
+                android:layoutHeight="80dp"
                 android:layoutMarginBottom="12dp"
-                android:src="@drawable/ic_empty_state"
-                android:tint="#64748B" />
+                android:background="#E2E8F0"
+                android:contentDescription="@string/empty_schedule_title" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -348,7 +348,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
-        android:layout_margin="16dp"
+        android:layoutMargin="16dp"
         android:text="@string/fab_new_booking"
         app:icon="@drawable/ic_add" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -10,7 +10,7 @@
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_marginHorizontal="@dimen/screen_horizontal_padding"
+        android:layoutMarginHorizontal="@dimen/screen_horizontal_padding"
         android:background="@color/surface_card"
         app:cardBackgroundColor="@color/surface_card"
         app:cardCornerRadius="@dimen/card_corner_radius"
@@ -109,14 +109,14 @@
 
                     <LinearLayout
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
+                        android:layoutHeight="wrap_content"
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
                         android:paddingEnd="12dp">
 
                         <ImageView
                             android:layout_width="32dp"
-                            android:layout_height="32dp"
+                            android:layoutHeight="32dp"
                             android:contentDescription="@string/welcome_feature_1_title"
                             android:src="@drawable/ic_lab"
                             app:tint="@color/brand_primary" />
@@ -138,7 +138,7 @@
 
                             <TextView
                                 android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
+                                android:layoutHeight="wrap_content"
                                 android:layoutMarginTop="2dp"
                                 android:text="@string/welcome_feature_1_desc"
                                 android:textColor="#64748B"
@@ -155,7 +155,7 @@
                         android:layoutMarginTop="12dp">
 
                         <ImageView
-                            android:layout_width="32dp"
+                            android:layoutWidth="32dp"
                             android:layoutHeight="32dp"
                             android:contentDescription="@string/welcome_feature_2_title"
                             android:src="@drawable/ic_lecture_hall"
@@ -163,7 +163,7 @@
 
                         <LinearLayout
                             android:layoutWidth="0dp"
-                            android:layout_height="wrap_content"
+                            android:layoutHeight="wrap_content"
                             android:layoutMarginStart="14dp"
                             android:layout_weight="1"
                             android:orientation="vertical">

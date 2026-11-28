@@ -17,6 +17,7 @@
     <string name="title_create_reservation">New Reservation</string>
 
     <!-- Welcome Screen -->
+    <string name="welcome_features_title">Key Features</string>
     <string name="welcome_badge">SMART CAMPUS SCHEDULING</string>
     <string name="welcome_btn_login">Log In</string>
     <string name="welcome_btn_register">Register</string>
